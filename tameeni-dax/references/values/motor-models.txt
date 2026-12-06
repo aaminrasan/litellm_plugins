@@ -107,7 +107,2337 @@ Spyder
 Sierra 3500 HD
 Golf GTI
 Levante S
-852
+Crawler Excavator
+Ram
+Avante
+CX-90
+HLX 150
+Creta Grand
+Caballero
+300
+Cybertruck
+CX-60
+S 680
+G 63
+Coupe
+Sport1000 S
+848
+Tanker
+Single Cab Chassis
+Station Wagon
+SUV
+Light Truck
+Town Car
+Sonic
+QY Equipment
+Admiral
+Wheel Loader
+V10 Cargo Van
+520
+Space Star
+S3
+Hiace Refrigerator
+Haval H6
+Taycan Electric
+Cobra
+Rexton
+Captur
+Tiggo 7
+Trax
+CS95
+820
+Q50
+Wingle 6
+Long Truck
+M5
+S 400 L
+DIO
+Q30
+Box Pickup
+Poer Single Cab
+Exige Cup 206
+GS5
+H8
+Tiida
+Xterra
+Z-Car
+Double Cabin
+Diesel Forklift
+i10 Sedan
+Santamo
+H-SH
+Civic 5-Door
+Jazz
+Bora
+Phaeton
+S-Type
+LX 570
+RX 450
+NX 200
+6x4 Tractor Head
+XV
+Racer
+Sirion
+Dumper
+458 Spider
+Aventador
+Classic Sedan
+H2
+SUV / Jeep
+Sweeper
+Excavator
+Sportsman
+Backhoe Loader
+Aeolus A30 Sedan
+Loader
+Emgrand
+Rodius SV
+Chairman
+BJ 1069
+GT
+NHR
+307 XT
+Crane/Lift
+Song Max
+Riviera
+1190 RC8 R
+360
+Omega
+A4
+A5
+S8
+Side-board Pickup
+Rodeo
+Waja AT
+Fury
+Trans Sport
+Solstice
+LeSabre
+X1
+750iL
+523i
+2002
+635
+325i Cabrio
+650i
+GS
+435i
+840i
+730iL
+Vantage V12
+Minibus
+RAV4
+Corolla Station Wagon
+Zelas
+Lexus LFA (Mapping error in source)
+Suburban
+Acadia
+Limited
+Adventure
+Superb
+Hatchback
+Flatbed
+Silverado
+Mystique
+Mondeo
+Ranger Double Cab
+Cougar
+Galaxy
+S60
+6x4 Tipper
+Bulldozer / Loader
+Elegance
+Grand Voyager
+Joice
+Concord
+Mazda 2 Sedan
+Galant
+Outlander
+Grandis Station
+S 420
+300 SE
+E 200 K
+ML 350
+ML 320
+Concrete Pump
+SL 56
+Sprinter
+Gloria
+Montana Van
+Deepal S07
+430i
+735i
+535
+550iA
+745
+325i
+430i Gran Coupe
+Combi
+207 Hatchback
+Boxer
+Camry
+Hiace
+VL
+Stargazer
+Sunny
+HS5
+Tang
+EQE 500
+V1
+Bike
+Jetour
+Reward
+GX3 Pro
+G-Class
+CX-5
+Cargo Van
+Teramont
+Leopard 5
+Shark 6
+QX55
+G50
+T60
+Bronco Raptor
+L3
+Panigale V4 S
+Carrera 4S
+Cayenne Turbo
+DBS V12
+S2 SUV
+GE3
+Tonale
+Genesis GV70
+T90
+Ram 1500
+R180W-9S
+Corsair
+V80 Van
+D90
+AB 125
+Scorpio
+ONE
+GLS 63
+Grand Wagoneer
+505 Pickup
+Tiggo 8
+730
+X2
+Carens
+GLE 53
+GLS 500
+T2
+CS75 Plus
+Sonata
+UNI-S
+GX 550
+Groove
+MU-X
+CX-30
+MKC
+CLA 180
+Q70
+Infiniti
+M3
+i20
+E400 Coupe
+GT 63
+GLB 250
+GLA 580
+Caravan
+i10
+GA6
+Tiggo 7 Pro
+Creta Wagon
+Refrigerator
+Odyssey
+Food Carrier
+Canter (Fuso Rival/Local Term)
+GS3
+Genesis GV
+Hunter Omega 2-Door
+F750GS
+Range Rover SC
+Defender 110 HSE
+Master
+Land Cruiser 300 GXR-L2
+Land Cruiser 300 GR-S
+Range Rover
+LS 500 BH
+Food Truck
+RX9
+Box Truck
+F8 Coupe
+Charger R/T
+Monjaro
+GA8
+Tank 300
+S4
+718 Cayman GTS
+RC
+G70
+Tank
+F800GS
+Highlander Hybrid
+Charger R/T Concept
+Bronco II
+300 S
+GLC 63 S Coupe
+NX 300h
+Velar 300 HP
+XUV 500
+Model Y
+Exeed TXL
+Express
+Territory Titanium
+GL 1800 A
+U-Tour
+CS35
+QX70
+Coolray
+X7
+CLS 450
+115
+S90
+GLB 200
+Bronco
+Kona Hybrid
+Rocky
+Rock Drill
+Jetour X70
+Single Cab Pickup
+Asphalt Milling
+Lifter/Aerial Platform
+H7
+Refrigerator Truck
+4WD / AWD
+Rock Crusher
+X1000
+Avenger
+Zephyr
+Single Cab
+Ninja 400
+MDX
+DK 150 S
+CT5
+Cullinan
+Boulevard
+A-Class
+RS Q3
+S1000RR
+F800S
+Hongqi HS5
+C32
+AMG GTS
+SL 55
+Sonet
+DBX
+570 GT
+X70S
+Hunter F70
+Scorpio DC
+5 Series
+K7 Sedan
+Leopard 8
+Bestune T77
+Bestune T33
+Eado Plus
+Roma Coupe
+Orlando
+718 Cayman
+Road Roller
+XC 170
+Fire Truck
+RS3
+CX-3
+Kona Wagon
+Q8
+X5
+5
+ZS 1
+Kicks Wagon
+Single Cabin
+X40 Wagon
+XT5
+C 300
+C 43
+T700
+CS75
+Besturn 77
+K900
+730Li
+Z8
+125i Cabrio
+Venza
+Mobile Workshop
+Extended Cab
+Refrigerated Truck
+Tudor
+K3
+CLS 53
+43 AMG
+Genesis G90
+Genesis G70
+QX56
+Short Tanker
+Portofino
+4WD
+Water Tanker
+Exige 260 Cup
+GM6
+GN6
+Double Cab Light Truck
+Tiggo
+Z7
+V-REX
+Colorado
+Tahoe Ambulance
+ForFour
+Continental
+Seal 07
+Ambulance
+Ghibli Sedan
+Logan
+ZT
+Z300 Sedan
+BJ40L
+A115
+L300
+Cold Miller / Asphalt Scraper
+Model S P85D
+E-Sedan
+Chief Vintage
+Hammer S
+Foundation Piling Rig
+GLE 43
+GS4
+MG6
+Pegas
+Soul
+AMG - A 35
+Evoque
+GTV
+Cargo
+HD 260
+Pump
+Z200 Excavator
+Large Bus
+Forklift / Crane
+Compactor/Roller
+EC8
+GC7
+SoCool Double Cab
+Pegasus SUV
+Small Bus
+Roller (Compactor)
+Lifter
+Commander
+Actyon
+SV320
+Forland
+Light Transport
+BJ 1099
+F6
+Driller/Excavator
+W 200
+Cruze
+Laramie 1500
+Yuejin
+Legend
+Vigor
+MR-V
+2-Wheel Bike
+Caddy Pickup Van
+Caddy
+Saveiro
+Scirocco
+Goods Van
+Amarok
+Goods
+Oley
+Double Cab
+Sherpa (Cheverty)
+Megane
+Espace
+Fluence
+Automatic
+Twizy
+H1
+Cayman
+Boxster
+Chassis
+Hydraulic Crane
+Diesel
+Harvester
+Roller
+Saloon
+Dozer / Scraper
+Tipper/Dump Truck
+Slingshot
+Victory (Brand)
+Wheel Excavator
+Backhoe
+S30
+Ninja 14
+Z1000
+Vulcan 1600
+C 350
+E 350
+CLK 200
+S 500 L
+ML 500
+CLS 350
+Actros
+C 200
+SEL 450
+E 300
+Road Sweeper
+Atego
+SL 350
+SL 65
+SEL 350
+550 CL
+CLS 550
+Mixer
+G65 AMG
+Zetros
+4141 Pump
+GLE 450
+Primera
+Pathfinder
+150
+Skyline
+Murano
+GT-R
+Winch Equipped
+DX AC
+Stellar Excel
+Trajet
+Terracan
+Gas Forklift
+Long Pickup
+Grandeur
+GL
+Dyna
+Creta SUV
+Civic Coupe
+CR-V
+FX35
+QX60
+XK8
+XF
+SUV / Box
+GS 460
+LX 470
+CT Sedan
+ES 350
+RC F
+Legacy
+Tribeca B9
+Terios
+Enzo Coupe
+F12
+Spider
+Murciélago Sport
+775F Dumper
+Excavator / Loader
+Tractor
+Nitro
+Custom Royal
+Power Wagon
+Octavia
+Roomster
+3-Wheel Bike
+Jimny
+Liana
+SX4
+Kizashi
+Inca
+Altea
+Corvette
+Impala
+Stake Body Truck
+Optra Sedan
+Avalanche
+Astro Van
+Cobalt
+Excavator/Driller
+Tracer
+Explorer
+Taurus
+Escape SUV
+Escape
+Mondeo Ghia B
+Lincoln Wagon
+Fiesta
+Fusion (USA)
+Super Cab (1.5 Cab)
+MXS
+Signature
+F-550
+E-450
+Mercury
+Asphalt Roller
+Barchetta
+Fleetwood
+XLR
+6 Series
+CT6
+Concorde
+LHS
+PT Cruiser
+300 Limited
+Clarus
+Pickup Series
+Pregio Bus
+Dyna / Light Truck
+Mohave
+Cadenza
+Optima
+626 Wagon
+6 Sedan
+Tribute
+Mazda 2 Hatchback
+Concrete Mixer
+6x4 Truck
+Pajero 2-Door
+Montero
+Tredia
+Granite
+Pajero Sport
+C 320
+S 600
+E 240
+Regular Tipper
+Smart
+B 170
+Series 4
+iX1
+M240i
+650i Sedan
+R1250RT
+K1200R
+745Li
+740Li
+328i
+120i
+252i
+218i
+5008
+308 Sedan
+206 Hatchback
+307 SW
+504 Pickup
+Corolla
+4Runner
+GX
+G
+Corona
+Winch
+MR2
+Innova Wagon
+Sequoia
+Highlander
+Scion
+Station Wagon SUV
+Aurion Sedan
+VXS
+Safari Van
+Stake Body
+Cheyenne
+Stowage
+Sedan/Salon
+Sierra
+Safari
+Willys
+Overland
+Cherokee Laredo
+Viper
+G8G
+MKS
+Roush Raptor
+740
+244 Wagon
+S40
+Tipper
+XC60
+6x4 (Six-Wheeler)
+V60 T4
+TXL
+NX 350
+T5 Evo
+Hayabusa
+T700L
+RX8
+GV80
+GV70
+Camaro
+I-Pace
+Wagon (SUV)
+3008
+ID.6
+Side-board with Crane
+5008 GT
+Park Avenue
+Wingle 5
+Roller/Compactor
+Bentayga
+SUV 4-Door
+FL 230
+Premium
+120
+1098
+Crawler Crane
+Excavator (Earth Mover)
+Denali
+Fridge Truck
+Bongo Reefer
+Truck-mounted Crane
+Kona
+Canter
+Garbage Compactor
+Container Reach Stacker
+GS8
+Creta
+Captiva
+520i
+990 Super Duke
+990 Supermoto
+690 Duke
+400 EXC
+CCX
+TD
+GS Wagon
+YU7
+New Carrying (Likely JMC)
+Vigus (Likely JMC)
+G6
+T-Roc Style
+IS 250
+Jetta
+X3 Pro
+i7
+K1600
+K4
+Starray
+G90
+Dodge Durango
+TVS
+Chrysler
+Navigator
+S09
+S06
+GS6
+J5
+Defender
+Grecale
+Torres
+CLA 300
+Corvette V8
+BJ40 Plus
+UX 300h
+HD 72
+X50
+690 SMC R
+IS 300
+J8
+Shine Max
+BJ80
+Terrain SLE
+Spectre
+County Bus
+Qin Pro
+Air
+HS
+CLA
+G80
+Aviator
+Preface
+Veka T4 Pro
+T1
+AX 100
+5C7
+Shine
+Suburban V8
+CLA 200
+Skyworth
+602 Sedan
+Whale
+H5
+AMG
+SU7
+Lincoln
+Tiguan
+SQ8
+Tiggo 9
+DFM
+V2
+Charger SRT Hellcat Redeye Widebody
+Jupiter
+GT 43
+NTORQ 125 RE
+CG125
+RX 350h
+Grenadier
+Veloster
+HX 220 HD
+GSX 250
+Model 3
+HS3
+Nautilus
+Lexus UX 300h
+C 220 d
+Atlas
+TX 350
+Blazer
+Apache
+D60
+S7
+X70 Plus
+RX 500
+Palisade Wagon
+GLA 250
+220i Coupe
+A 250
+T77 Wagon
+735iAL
+E63 AMG
+C32 Double Cab
+730iA
+BJ40
+GLA 200
+Tank 500
+King Kong
+Grand i10
+GT 53
+AMG 53
+GLC 350
+C 220 Sedan
+E 53
+Elantra
+VX
+Land Cruiser 300 VJA
+Tucson
+Santa Fe
+Accent
+Empow
+Fronx
+C7 Bus
+Mini Excavator
+Abarth
+695
+AMG GLE 53
+Tahoe
+Tiggo 5
+Arrizo 7
+Joylong
+Food Cart / Truck
+Cerato
+ID.4
+Wingle 7
+H6 GT
+Emkoo
+Palisade
+Arrizo 8
+FD50
+Staria
+Yukon
+Genesis GV80
+i30 Sedan
+Porter
+Terrain
+200 L
+EQS 580
+H-1
+Crawler Excavator (Likely Daewoo/Doosan)
+Range Rover E6P
+J7
+500
+SL 280
+C5
+Pajero
+335i Cabrio
+MKZ
+Cooper S
+Wheel Dozer
+Huracán
+Odyssey Van
+Acura
+Porter Pickup
+Starex
+Flatbed with Crane
+City
+Container
+4MATIC+
+Stonic
+Lexus ES 300
+Attrage
+Passenger Bus
+Crane Truck
+Side-board Truck
+Super Q4
+Jeep
+GS 1 Wagon
+Side-board Box
+Insulated Box Truck
+550
+Clean
+911 Turbo Cabriolet
+G3
+307 CC
+Landtrek
+407 Sedan
+FJ Cruiser
+Light Truck (Dyna)
+Haval H6S
+Poer
+Liberty
+Fargo Single Cab
+GT Sport
+Dargo
+Side Loader/Crane
+Side Box Truck
+6x4 Tanker
+QX50
+Tiggo 2
+GLE 350
+CS85
+Azkarra
+Jolion
+508 Allure
+T99
+Arrizo 5
+GLS 580
+500C
+BJ30
+S 580
+Alsvin
+Bestune 70S
+Dashing
+X55
+UNI-V
+LX
+HN 1
+Urban Cruiser
+CS35 Plus
+Gladiator
+Tundra
+Rush
+Rifter
+404 Pickup
+GLC 43
+Hongqi HS7
+Giulia
+Urban
+T70 Pickup
+ZR-V
+ASX
+Lexus RX 350
+Lexus ES 350
+L200
+RX
+Crosstrek
+Poer King Kong
+AX7
+Silver Shadow/Spirit
+Tivoli
+e-tron
+e-tron GT
+Satria
+VZR 1800
+A60 Max
+AM9C
+Territory
+Vitara GLX
+BJ40 S
+Senova
+812 GTS
+508 GT
+Territory Trend
+540
+Forthing U-Tour M4
+Grecale Modena
+Veloz
+735
+Hongqi Ousado
+MC20
+Tank 400
+Haval H2
+SL 560
+M240i xDrive
+Arrizo 6
+Raize
+F-Type
+F-250
+UNI-K
+DX5
+BX7
+ES
+ES 300
+ES 250
+Electric
+Wheel Crane
+E-150
+F-250 Super Duty
+Towner
+G 500 L
+E300 Coupe
+S 63 L
+C 450 AMG
+V 250 EL
+GLC 43 AMG
+i40
+Sonata Hybrid
+F-Type 2.0 300
+LS 600hL
+NX 200t
+SC
+LX 570 SUV
+Range Rover Evoque
+Carrera Turbo
+911 Turbo S Cabriolet
+GTS
+V12
+Arnage
+RDX
+Niva
+Vesta
+BX5
+E7
+GA3S
+Xuanlang
+TUV 300
+911
+Sierra 1500
+Emgrand GT
+Wraith
+Transit Connect
+500L
+Tipo
+500e
+Range Rover Sport
+Euramobil
+Grand Creta
+Exeed VX
+Long Bed Pickup
+840
+Alpina B5
+F800ST
+Innova
+RAV4 EV
+Yaris Sedan
+E AMG
+Giulia Veloce
+Tiggo 4 Pro
+CB 1000
+Hunter Omega 4-Door
+K5 EX
+K8 EX
+Sonet EX
+Land Cruiser 300 GXR-L4
+Land Cruiser 300 VX
+Land Cruiser 300 GXR-L3
+Land Cruiser 300 GXR
+Land Cruiser 300 VXR
+Land Cruiser 300 GXR-2
+Land Cruiser 300 GXR-3
+Land Cruiser 300 GXR-4
+Corolla Cross XLE
+Corolla Cross LE
+Land Cruiser 300 GXR-V
+Staria Luxury 9 Seats
+Staria Luxury 7 Seats
+GSX-R 600
+Maybach S 680
+Abarth 595
+Land Cruiser 300 GX
+NX 350 AA
+NX 350 BB
+NX 350 FF
+LS 500 HH
+NX 350 AH
+NX 350 BH
+NX 350 HH
+D270
+Arrizo 5 Pro
+929 Coupe
+Haval Dargo
+NX 350 CC
+Liteace
+GV90
+RC 300
+F-Series
+N-Series
+Crew Cab
+Continental Flying Spur
+718 Boxster S
+Wagon (Panamera Sport Turismo)
+A32
+GA7
+Terralord
+Okavango
+F8
+Tourneo
+Velar
+Jetour X7
+S6
+2 Series
+GLE 200
+Classic/Antique
+430i Coupe
+Davac Truck
+Tiggo 8 Pro
+Doblò
+Gladiator/Double Cab Pickup
+Dargo Adventure
+HD 78
+Arrizo 6 Pro
+Hunter
+Side-board
+Closed Box Truck
+Water Tanker (White)
+ZS 1.1
+Wira
+Fortwo Brabus
+Hunter Sigma
+Hunter Delta
+Velar HSE
+Range Rover HSE
+Range Rover S
+Defender 90 SE
+Defender 90 HSE
+Defender 90 X
+Defender 90 SC
+Defender 90 X V8
+Defender 110 X
+Defender 110 X V8
+Defender 110 SC
+3
+Exeed
+AMG - GLB 35
+RX - F Sport
+M440i
+T-Roc
+RS Q8
+Duke 390
+T8
+430i Sedan
+Alpina B3
+3 Series
+120i Cabrio
+F7
+Hongqi
+Hongqi H9
+Fat Boy
+WRX
+Haval Jolion
+7 Series
+315
+911 Carrera 4S
+T33
+X90
+Han
+Pickup with Box
+Song Pro
+750 S
+Land Cruiser
+Bajaj
+SUV/Jeep
+K4000G
+Tiggo 4
+F8 Spider
+Tiggo 2 Pro
+Tiggo 3
+Xenon
+S7 Pro
+GSX 1300 R
+Frison T8
+Cerato Hatchback
+428i
+GSX 750
+CT4
+Emgrand GS
+Pacifica
+Testarossa
+TR 150 S
+GL 550
+Minivan
+Binray
+911 Carrera (992)
+X4 30i
+525i Sedan
+L7
+XE
+A45 AMG
+CLA 45 AMG
+E43
+GLA 220
+E63
+GT C
+GLS 350
+ZST
+ZS EV
+X40
+Lorry
+DX3 Wagon
+728iL
+K1300S
+120i Coupe
+M4
+F850GS
+Hongqi H5
+C31
+C35
+AMG E53
+504
+Mini
+Raptor
+Jeep Compass
+Korando
+H6 Wagon
+Carrera S
+Model S
+Carry Box
+GLC 63
+570 S
+720 S
+Giulietta
+DB11
+Tugella
+GA4
+GLC 63 S
+Refrigerated Pickup
+Dzire
+607
+Yukon XL
+XT6
+CLA 35
+Q60
+Targa
+VT 750 Shadow
+GS3S
+DRD
+A5 Sedan
+500X
+GLC 350e
+E-Pace
+Arrizo 3
+Discovery Sport
+K5
+C400GT
+GLA 35
+Jimny 2-Door
+GX Diesel
+Bongo Freezer Truck
+GLA 45
+DR 160
+Dokker
+760
+HPA
+F7x
+F3
+Dominar Motorcycle
+212 D
+Compact Car
+Model X 100D
+Country
+Renault
+Road Marking Machine
+Rainier
+Hitch
+JCB Loader
+Cement Pump
+GS7
+GM8
+MKX
+Crane/Lifter
+HG 110
+Closed Box
+Eclipse Cross
+Zafira
 Tadano
-Pure
-N/A
+Trencher
+Pulsar
+Single Cab Dumper
+Double Cab Dumper
+Single Cab Light Truck
+SUV (Cayenne/Macan)
+Regular Tractor
+812 Superfast
+GTC
+488 Pista
+488 GTB
+Hybrid Sedan
+Savana Cargo
+Journey
+Ciaz
+Vitara
+Tudor Coupe
+Deluxe
+Reefer / Fridge Truck
+Niro
+GLC 250
+V 250
+GLE 400
+C 450
+GLE 63
+A 200
+Sentra
+Patrol Ambulance
+Santa Fe SUV
+Beetle
+LX 450
+SC 430
+488 Spider
+Dumper Truck
+Tipper Dumper
+966 Loader
+2WD
+Panamera
+911 Turbo
+Trail Boss
+Polaris Indy
+Fanco
+Fankoosh
+Poer Double Cab
+XCMG
+Grove
+Mobile Kitchen
+GLS 400
+NX 300
+UX 200
+Besturn X40
+RX5
+Traverse
+300S
+Haval H9
+S90 T6
+LS 350
+RX-7
+Partner
+Express 3500
+E 250
+SB
+Convertible Coupe
+Motorcycle/Buggy
+GN8
+DH 125
+LS 500
+750
+GLC 300
+Q3
+CC
+K7
+LC 500
+RS7
+SQ5
+630
+328
+M Power
+K1200GT
+G650XK
+760iAL
+M440i Gran Coupe
+520i Sedan
+K1200S
+R1200GS
+Lexus RX 450 (Mapping error in source)
+Mirai
+Equipment 42
+Aurion
+Granvia
+C-HR
+Rush F800
+H-100
+Genesis G80
+DD90 Iron
+Rush Wagon
+XLV
+Ranger
+Stinger
+Equipped as Restaurant
+Rapid
+6
+Canter Long
+Ducato
+XT4
+Double Cabin Lorry
+H6
+Q2
+Telluride
+XC40
+ZS
+1 Series
+GL 400
+Vito Tourer 121
+GLC 200
+Sport HSE
+Lighting Tower/Lift
+BW Series
+Shunting Tractor
+TLX
+Telehandler
+Roadmaster
+Waja
+Cement Mixer
+911 Carrera
+Convertible
+Dawn
+Kodiaq
+Ertiga
+Micra
+Arteon
+Urus
+Drill Rig
+125cc
+Compactor
+420 Tractor Head
+EX7
+4x4 Tractor
+U5 Plus
+D50
+BJ60
+S3 SUV
+Agricultural Tractor
+L300 Gasoline
+300 Gasoline
+Tow Winch
+Saw Crane
+Trencher / Excavator
+730 Li
+Large Coach
+Vision
+Zonda
+Dark Horse
+Chief Classic
+Chief Tan
+Scout
+Aerial Lift
+Ambulance Van
+Maxus Van
+Coach
+Crawler Dozer
+Grand Tiger
+Grader
+Karma
+SC2
+Roadster
+Matador
+Quattroporte
+GranCabrio
+Levante Wagon
+Motorcycle / Scooter
+Winch Equipment
+MK V
+Z100 Sedan
+T200 SUV
+V10 Passenger Van
+V10 Van
+T600 SUV
+Swingo 200
+Bulldozer
+Street Sweeper
+Lifter/Crane
+Waste Compactor
+Sedan 738
+F7 GL
+Atto 3
+F5
+Song Plus
+Seal
+X35
+Gran Max
+W 1000
+Aveo
+CR8C
+Carnival
+CC 102
+Crew Cab (Double Cab)
+Quad Cab (1.5 Cab)
+QY70
+Bicycle/Bike
+Cooper
+Countryman
+Freeca SUV
+500cc
+Compact Excavator
+Van 3500
+Salon
+S3481
+Sierra Pickup
+BQ 647
+Sonic Hatchback
+Sonic Sedan
+2-Wheel Motorcycle
+Chiron
+Crossblade
+Sport 52 Hatch
+i40 Sedan
+R 20
+Crane/Telehandler
+6-Wheeler Dumper
+Bullet 500
+Flying
+Clean (Sweeper)
+5303
+ZZ
+Lift
+4017 PS
+Bentley Style
+Container Handler
+QQ6
+QQ3
+Eastar
+V5
+Varica
+Crane / Lifter
+Single Cabin Pickup
+Breva 750
+1200 Sport
+V7 Classic
+Monster 1100 S
+748
+Monster 1100
+DS1000
+1198
+Monster S4R
+Monster 695
+GT1000
+Monster 696
+1198 S
+749
+Armored Vehicle
+740 Li
+Apollo
+Water Well Drill
+D40K
+Crusher
+CA 302
+669 Equipment
+Excavator/Poclain
+Super Clipper
+Parisienne Sedan
+1190 RC8
+990 Adventure
+990 Adventure S
+690 Supermoto
+690 Enduro
+690 Enduro R
+125 EXC
+250 EXC
+300 EXC
+MF4
+MF5
+R Edition
+350
+S7 SUV
+LTM
+Winch Crane
+Constellation
+SH Excavator
+Indian (Brand)
+Bonneville
+Diana/Light Truck
+Regal
+X-Bow
+Actyon Pickup
+Kyron
+Rexton 072
+Rodius
+Wheel Loader/Bulldozer
+Ollin
+Aumark
+Auman
+BJ 6536
+BJ 1129
+SUV / Saloon
+Sauvana
+S510B
+Tractor Dumper
+Continental GT
+Azure
+Mulsanne
+Baodian
+NKR
+Samand XL
+Paver/Extension Equipment
+Truck Crane
+Voyager
+Pickup (Mapping error in source)
+Skid Steer
+FM 115D
+772 Dumper
+3CX
+Ninja 10
+Spitfire
+Eagle
+FC
+MK
+CK
+EC7
+LC
+GX7
+Hover
+Sing
+SoCool Single Cab
+3 Cabs
+Peri
+Florid
+SoCool 3 Cabs
+Ninja 6
+Ninja 250
+Vulcan 1700
+Vulcan 1700T
+Vulcan 900C
+Vulcan 900
+KLR 650
+KX 450
+KLX 450
+KX 100
+KFX 700
+Bulldozer 350
+330
+Hopper
+Mechanism/Machine
+Mini Bus
+Winch Truck
+RT 555
+Double Cab 4x4
+Tiggo SUV
+Kelisa Sedan
+Cargo Box
+Bucket Truck
+ZX350
+ZX200 Crawler
+PC200-5
+Earth Mover
+Shovel
+D155
+Motorcycle (Can-Am)
+Magnum
+4-Wheel ATV
+Villager 4-6-8
+V6
+Lancia Thesis
+VXR
+Big Dog
+Spy Racing
+Rexton 320
+Rexton 290
+Rexton 230
+Truck Head
+HH 33
+ZX870
+Battery Forklift
+Duster
+Symbol
+Talisman
+Hummer SUV
+H3
+911 GT2
+Indica Marina
+Indica Sedan
+Sumo SUV
+Faun Crane
+DBS
+Rapide
+Vantage
+Vanquish
+DB9
+Vantage V8
+Mobile Clinic
+Tipper / Dump Truck
+Scraper / Excavator
+428F Backhoe Loader
+Asphalt Miller
+Pipelayer
+Box / SUV
+X80
+B90
+B70
+B50
+N7
+Clio
+Laguna
+Sport Hatchback
+Scenic Station
+Vel Satis
+Kangoo
+911 GT3
+Turbo
+911 Carrera T
+Carrera
+718 Cayman S
+911 Carrera S
+Riva
+HFC
+Winch/Tow Truck
+Container Washer
+UX 200 SUV
+GS 250
+GS 200t
+Deer
+Dyna/Light Truck
+MX Excavator
+Dyna (Light Truck)
+1-Door Sport
+Impreza
+Forester
+Outback
+Legacy Wagon
+Delta
+Gran Move
+Extol Sirion
+Applause
+Charade
+Jeep/SUV
+SUV/Box
+Sedan (e.g. GTC4Lusso)
+430 Coupe
+599 Coupe
+612 Coupe
+430 Convertible
+California
+FF
+LaFerrari
+458 Italia
+458 Speciale
+Diablo
+Superleggera
+Gallardo Coupe
+Gallardo
+PP 651C
+Koleos
+Safrane
+Veracruz
+Genesis
+Coupe Sedan
+XG 300
+Dynasty
+1600 cc
+Universe
+Touareg (V6/V8/V12)
+Phaeton (V8/V12)
+Touran
+Sharan
+Eos
+Rabbit
+Tiguan Wagon
+QX4
+Q45
+G37
+FX50
+FX
+EX
+JX35
+QX80
+M45
+QX60 Sedan
+G35
+XJ
+F-Pace
+LS
+IS 350
+GS 300
+LS 460
+RX 350
+LS 430 Sedan
+LS 400
+RX 300
+RX 330
+GX 460
+LS 600
+GS 430
+LFA
+ES 330
+IS F
+GS 350
+RC 350
+GS 450
+BRZ
+Lanos (Likely)
+Lanos
+Matiz
+Musso
+Nubira
+Tacuma
+Maepsy
+Box/Station Wagon
+GT 150
+HD 1105
+Wing Box
+Armored Van
+Civic
+Accord Coupe
+Accord
+HR-V
+S2000
+Odyssey 5-Door
+Prelude Coupe
+4-Wheel Bike/ATV
+Integra
+Stream
+V-Van
+Pilot
+Crosstour
+Polo
+Golf
+Caravelle
+Touareg SUV
+SLK 280
+CLK 280
+S 280
+S 350
+S 350 L
+S 600 L
+CL 500
+CL 600
+ML 450
+GL 450
+GL 500
+G 500
+G63 AMG
+CLS 500
+R 200
+R 280
+R63 AMG
+C 63
+Qashqai
+Armada
+Quest
+Rogue
+Long Chassis
+Teana Sedan
+Cabstar
+GXE
+Station
+UD
+Box Chassis
+Titan
+Juke
+Versa
+Galloper 2-Door
+Galloper 4-Door
+Centennial
+Scoupe
+Express Bus
+Skid Steer Loader
+Tuscan Wagon
+Getter Box
+Short Pickup
+Getz
+Matrix
+GL Sedan
+Benz
+R 350
+Long
+E 500
+SEC 500
+SEL 560
+SE 300
+S 260
+S 430
+SEL 300
+SE 500
+E 420
+GLK 280
+E 190
+E 50
+S 550
+SEL 500
+G 55
+CE 300
+S 63
+C 230
+E 220
+GLK
+1944 Pickup/Truck
+SLK 350
+SL 300
+Vito 126
+Daimler Benz
+R 300
+CLS 63
+GLK 350
+SL 400
+C 250
+S 400
+ML 400
+CLS 400
+CLA 250
+GLE 500
+Laurel
+Altima
+Maxima
+Cedric
+Terrano
+Patrol 2-Door
+Patrol 4-Door
+Patrol Wagon
+Patrol Pickup
+Urvan Box
+Urvan
+Civilian
+200
+280
+240
+180
+Comfort
+ZX
+Bluebird
+X-Trail
+Armada/Murano
+Navara
+190
+560
+380
+220
+320 SE
+SE 350
+Maybach
+SL 500
+250
+E 400
+B 150
+B 200
+C 200 K
+C 180
+C 280
+C63 AMG
+E 230
+E 280
+SLK 200
+Regular Tractor Head
+E 55
+280 SE
+Rescue Vehicle
+E 550
+B 160
+Truck and Crane
+S63 AMG
+4WD/AWD
+929 Station
+Truck 31
+Sentia
+Miata
+E-Bus
+3 Sedan
+CX-9
+MX-5
+626 Station
+Mazda 6 Ultra
+CX-7
+Fuso
+Eclipse
+MG400 Equipment
+Spreader
+L400
+Grandis
+Lancer EX
+Pajero SUV
+Evolution
+C 240
+E 320
+E 430
+S 500
+S 320
+SL 600
+E 200
+Regular Truck
+Regular Tanker
+260
+230
+S 300
+CL 550
+Quoris
+323 Sedan
+626 Sedan
+MPV
+Xedos
+929
+323 Station
+Bravo Bus
+Fire Engine
+Lancer
+Sigma
+Space Wagon
+Pajero 4-Door
+Nativa SUV
+Rosa Bus
+Magna
+Galant Station
+Forklifts
+Dyna (Medium Truck)
+Exceed L3000
+Crane/Hoist
+Nativa
+Lincoln U88
+Flex
+Ranger Single Cab
+Freestar
+Econoline
+Winch / Tow Truck
+F-450
+Mariner
+F-150
+F-350
+E-350
+XC90
+XC70
+C30 Coupe
+Mixer Truck
+New Yorker
+Stratus
+Neon
+300M
+Imperial
+Town & Country Van
+300C
+Charger
+Crossfire
+Sebring Sedan
+Cherokee
+Dodge
+300C Limited
+Daimler
+200C
+Wrangler SUV
+Sephia
+Sportage
+Double Cab Truck
+Shuma Hatchback
+Rio Sedan
+Rio Hatchback
+Towner Pickup
+Asia Combi
+Carens Wagon
+Opirus
+Sorento
+Picanto
+Soul Hatchback
+Soul Sedan
+Panel Van
+Monterey
+Contour
+Classic
+Equipped Caravan
+Everest
+XLT
+Five Hundred
+Figo
+Marauder
+Raptor Pickup
+EcoSport
+MKT
+640
+244
+740 Wagon
+640 SUV/Wagon
+S80
+S70
+C70 Coupe
+V70
+SD110
+P7820
+V40
+Trailer Head
+Standard Tipper
+Tractor 650
+BL61B
+Amazon 122S
+Equipped Truck
+Croma
+Mobile Home
+Alfa Romeo
+Linea
+Deville
+Seville
+Catera
+Escalade
+Escalade 4x4
+CTS
+DTS
+SLS
+BLS
+SRX
+STS
+Eldorado
+Spirit
+Brougham
+ATS
+XTS
+Excursion
+Tempo
+Taurus Sedan
+Taurus Wagon
+Mustang
+Navigator SUV
+Windstar
+Thunderbird
+Tioga
+Mondeo Ghia
+Fordkwa
+Topaz
+Probe Coupe
+Edge
+Montego
+Milan
+F-053
+Skyliner
+Fusion
+Escort
+850
+960
+940
+Fabia
+Transport Pickup
+Jeep 2-Door
+Jeep 4-Door
+4-Wheel Bike (ATV)
+Grand Vitara
+Baleno
+Swift
+Ignis (Brown)
+Alto
+Carry Pickup
+APV
+XL7
+Celerio
+Forenza
+Super Carry Pickup
+Samurai
+Spacia/Spaz
+Toledo
+Cordoba
+Ibiza
+Alhambra
+Barina
+Sportlet
+Epica Sedan
+Spark
+Uplander
+Monte Carlo
+Equinox
+Extended Cab (1.5 Cab)
+Fleetmaster
+Grand Marquis
+Sable
+Sable Wagon
+Mountaineer
+Victoria
+Expedition
+Focus
+SE 5-Door
+S Convertible
+Liner
+Arc
+X
+Felicia
+Leon Sport
+Caprice
+Cavalier
+Venture
+Malibu
+Lumina
+Jimmy
+Celebrity
+Sprint
+Nova
+Corsica
+Caprice Wagon/Box
+607 Sedan
+208
+206 CC
+407 Coupe
+Expert
+207 CC
+508 Access
+508 GT-Line
+505
+Aurion Standard
+Aurion Grande
+Revo (Hilux)
+Solara Convertible
+Blazer (Likely data entry error)
+Grande
+Zelas Coupe
+Yukon Denali
+Wrangler
+Renegade
+Laredo
+Compass
+Patriot
+La Forza
+Intrepid
+Grand Caravan
+Durango
+Dakota Pickup
+Blazer (Likely data error)
+Sebring Sedan (Dodge Mapping)
+Caliber
+Zimmer
+G300
+Challenger
+Dakota
+Charger Sedan
+Phantom
+Bentley (Style)
+S
+SE
+Aero
+206
+308
+Cressida
+Tercel
+Avalon
+Echo
+VX-R
+GX-R
+Land Cruiser Pickup
+Crown
+Prado
+Cressida Station Wagon
+Camry Station Wagon
+Grand Luxe
+Previa
+Celica
+Land Cruiser Hardtop
+Land Cruiser Soft Top
+Supra
+Tundra Double Cab
+Land Cruiser 70 Series
+Hilux
+Hardtop
+Deluxe Long
+Tundra Single Cab
+86
+SXP
+Avanza
+Single Cab Long Bed
+EX-R
+Prius
+Sonoma
+Vandura
+Envoy
+Savana Passenger
+Savana Van
+Extended Cab Pickup
+M6
+323i
+528i
+R18
+740iL
+525i
+Alpina B6
+118
+730iAL
+M850i
+R nineT
+R1200R
+R1200S
+i8
+K1300GT
+F800R
+640i
+540i
+X4 M
+Gran Coupe
+125i Coupe
+320i
+218i Sedan
+Mini Cooper S
+R1200RT
+2008
+406
+307
+301
+Mark II
+Sienna
+Century
+Fortuner
+Yaris
+Parisienne Station Wagon
+Electra
+Cabrio
+318i
+Mini Cooper
+750Li
+320i Cabrio
+730 Sedan
+750iAL
+645
+320
+750i
+530
+728i
+316i
+Z3
+M8
+K1300R
+550i
+SUV (X-Series)
+Z4
+420i Sedan
+S1000XR
+XM
+335i Coupe
+M8 Gran Coupe
+K1200LT
+535i
+850i
+M3 Cabrio
+R1150GS
+G450X
+440i
+8 Series
+F650GS
+R1250GSA
+740iAL
+Undefined
+Vectra
+Astra
+Corsa
+A3
+A6
+A8
+Q7
+TT
+R8
+RS6
+R5
+S5
+Jeep (SUV)
+A1
+A7
+Regency
+Ninety-Eight
+4x4 Single Cab
+4x4 Double Cab
+4-Door SUV
+2-Door SUV
+Pickup Truck
+4x4 Truck
+Trooper
+Heavy Duty Truck
+Short Bed Pickup
+GEN-2
+Flying Spur
+Neon Sedan
+SUV (Bentayga)
+Firebird
+Catalina
+320 Sedan
+650i Coupe
+C400X
+R90 Scrambler
+G650XM
+R1200C
+530i
+745i Sedan
+M2
+118i
+740i Sedan
+116i
+K1600GT
+G310R
+M6 Cabrio
+135i Coupe

@@ -6,10 +6,21 @@ Use only the tables, columns and measures listed here. Copy every name character
 
 ## Contents
 
+- [Before you answer](#before-you-answer)
 - [Model rules](#model-rules)
 - [Tables](#tables)
 - [Columns](#columns)
 - [Measures](#measures)
+- [Derived metrics](#derived-metrics)
+
+## Before you answer
+
+These splits change almost every figure in this model. Check each one against the question. If the question does not settle it, follow the ambiguity rules in SKILL.md: show the variants side by side, or ask.
+
+- New policy or addition? Almost every figure splits by 'EventTypes'[Event Type]. [# Policies] counts new policies only, [# Additions] member additions only, [# Transactions] both. [# Queries] counts requests of both types unless it is filtered.
+- With or without VAT? There is no plain GWP measure.
+- Which member count? [# Members] for transactions, [# Policy Members] for new policies only, the '- Breakdown' measures when splitting by member attributes.
+- Which date? Queries and customers are counted on the created date, purchases on the payment completed date. A ratio of the two mixes both dates when a period is applied.
 
 ## Model rules
 
@@ -18,6 +29,7 @@ Use only the tables, columns and measures listed here. Copy every name character
 - A transaction is any purchased event. [# Policies] counts new policy purchases only, [# Additions] counts member additions to an existing policy.
 - Member attributes (gender, age, nationality, class of each member) live in 'EventMembers'. Use the '- Breakdown' measures or [# Members - Unique] with them. Amount measures such as GWP cannot be split by member attributes.
 - Measures ending in % (for example [# Policies %]) return the share of the total across the current breakdown.
+- Many columns contain a blank value for records where the attribute is unknown. A blank row in a breakdown is normal; keep it and label it as not specified.
 - Never return individual members or customers. Answers are aggregated figures only.
 
 ## Tables
@@ -40,10 +52,10 @@ Reference a column as `'Table'[Column]`.
 
 - `'Dates'[Date]`: Date at day grain. Use for a specific day, a date range, or time intelligence.
 - `'Dates'[Year]`: 4-digit calendar year.
-- `'Dates'[Quarter]`: Quarter label.
-- `'Dates'[Year-Quarter]`: Year and quarter label.
+- `'Dates'[Quarter]`: Quarter label. Values: [Q1], [Q2], [Q3], [Q4].
+- `'Dates'[Year-Quarter]`: Year and quarter label. Format [2019-Q3], from 2019-Q3 to 2026-Q4.
 - `'Dates'[MonthNo]`: Month number (1-12).
-- `'Dates'[Month]`: Short month name.
+- `'Dates'[Month]`: Short month name. Values: [Jan], [Feb], [Mar], [Apr], [May], [Jun], [Jul], [Aug], [Sep], [Oct], [Nov], [Dec].
 - `'Dates'[MonthFull]`: Full month name.
 - `'Dates'[Year-Month]`: Year and month label, useful for monthly trends across years.
 - `'Dates'[Week]`: Week of the year label.
@@ -57,67 +69,67 @@ Reference a column as `'Table'[Column]`.
 
 ### 'EventTypes'
 
-- `'EventTypes'[Event Type]`: Type of event: new policy or member addition.
+- `'EventTypes'[Event Type]`: Type of event: new policy or member addition. Values: [Addition], [New Policy].
 
 ### 'PolicyStatuses'
 
-- `'PolicyStatuses'[Policy Status]`: Current status of the policy.
+- `'PolicyStatuses'[Policy Status]`: Current status of the policy. Values: [Active], [Expired].
 
 ### 'FlowTypes'
 
-- `'FlowTypes'[Flow Type]`: Purchase flow type.
+- `'FlowTypes'[Flow Type]`: Purchase flow type. Values: [Core], [Gold].
 
 ### 'InsuranceCompanies'
 
-- `'InsuranceCompanies'[IC]`: Insurance company name in English. Use this column for any insurance company breakdown or filter.
+- `'InsuranceCompanies'[IC]`: Insurance company name in English. Use this column for any insurance company breakdown or filter. 31 stored values. Look the name up in values/insurance-companies.md.
 
 ### 'Products'
 
-- `'Products'[Product]`: Insurance product name.
-- `'Products'[Product Type]`: Type of the insurance product.
+- `'Products'[Product]`: Insurance product name. 57 stored values. Look the name up in values/health-sme-products.md.
+- `'Products'[Product Type]`: Type of the insurance product. Values: [Essential], [Executive], [Premium], [Smart], [Standard].
 
 ### 'Cities'
 
-- `'Cities'[City]`: City name in English.
-- `'Cities'[Region]`: Region name in English.
+- `'Cities'[City]`: City name in English. 191 stored values. Look the name up in values/cities.md.
+- `'Cities'[Region]`: Region name in English. Values: [Al-Jouf], [Asir], [Baha], [Eastern], [Hail], [Jizan], [Madinah], [Makkah], [Najran], [Northern Border], [Qasim], [Riyadh], [Tabouk].
 
 ### 'Events'
 
-- `'Events'[Payment Gateway]`: Payment gateway used.
-- `'Events'[Payment Type]`: Payment method used.
-- `'Events'[Compulsory]`: Whether the policy is compulsory insurance, as a label.
+- `'Events'[Payment Gateway]`: Payment gateway used. Values: [ARB], [Edaat], [HyperPay], [Payfort], [Tamara], [TAP], [Unknown].
+- `'Events'[Payment Type]`: Payment method used. Values: [BASEETA], [MADA], [MASTERCARD], [SADADDirectBiller], [Tamara], [Unknown], [VISA].
+- `'Events'[Compulsory]`: Whether the policy is compulsory insurance, as a label. Values: [Compulsory], [Noncomplusory]. Copy the spelling exactly, including [Noncomplusory].
 - `'Events'[IsCompulsory]`: Boolean. TRUE when the policy is compulsory insurance.
 - `'Events'[IsRenewalCustomer]`: Boolean. TRUE when the customer is renewing.
 - `'Events'[CustomerPolicyRank]`: Sequence of the policy for the customer: 1 = first policy, 2 = second, and so on.
-- `'Events'[Classes]`: Combination of insurance classes on the transaction.
-- `'Events'[ClassesCustom]`: Grouped combination of insurance classes on the transaction.
+- `'Events'[Classes]`: Combination of insurance classes on the transaction. Classes joined by commas with no spaces, for example [A], [B,A], [B,A,VIP]. 31 combinations exist.
+- `'Events'[ClassesCustom]`: Grouped combination of insurance classes on the transaction. Values: [A], [B], [Basic], [C], [Combined], [VIP].
 - `'Events'[ClassesCount]`: Number of different insurance classes on the transaction.
 - `'Events'[Policy Members Count]`: Number of members on the policy.
-- `'Events'[Policy Member Count (bins)]`: Policy members count in ready-made bands (company size).
-- `'Events'[Policy Members Count (bins) V2]`: Policy members count in an alternative set of bands.
-- `'Events'[Member Count (bins)]`: Transaction members count in ready-made bands.
+- `'Events'[Policy Member Count (bins)]`: Policy members count in ready-made bands (company size). Each band is labelled by its upper limit, for example [< 10], [< 25], [< 100]. The labels are text, so they sort alphabetically, not by size.
+- `'Events'[Policy Members Count (bins) V2]`: Policy members count in an alternative set of bands. Values: [1-5], [6-10], [11-15], [16-20], [21-25], [26-50], [51-100], [101-250], [251+].
+- `'Events'[Member Count (bins)]`: Transaction members count in ready-made bands. Each band is labelled by its upper limit, for example [< 10], [< 25], [< 100]. The labels are text, so they sort alphabetically, not by size.
 - `'Events'[PolicyExpiryDate]`: Date the policy expires.
 - `'Events'[PaymentCompletedDate]`: Date the payment was completed. Prefer 'Dates' columns for filtering.
 - `'Events'[CreatedDate]`: Date the event was created.
 
 ### 'EventClasses'
 
-- `'EventClasses'[Class]`: Insurance class of the members.
-- `'EventClasses'[Class Category]`: Category of the insurance class.
+- `'EventClasses'[Class]`: Insurance class of the members. Values: [A], [B], [Basic], [C], [VIP].
+- `'EventClasses'[Class Category]`: Category of the insurance class. Values: [C or Basic], [VIP or A or B].
 
 ### 'EventMembers'
 
-- `'EventMembers'[Gender]`: Member gender.
+- `'EventMembers'[Gender]`: Member gender. Values: [Female], [Male].
 - `'EventMembers'[Member Age]`: Member age in years.
-- `'EventMembers'[Member Age (bins)]`: Member age in ready-made bands.
-- `'EventMembers'[Nationality]`: Member nationality.
-- `'EventMembers'[Marital Status]`: Member marital status.
-- `'EventMembers'[Member Type]`: Type of member (for example employee or dependent).
-- `'EventMembers'[Class]`: Insurance class of the member.
-- `'EventMembers'[Class Category]`: Category of the member's insurance class.
-- `'EventMembers'[Identity Type]`: Member identity type.
-- `'EventMembers'[Identity Document Type]`: Member identity document type.
-- `'EventMembers'[Job]`: Member job.
+- `'EventMembers'[Member Age (bins)]`: Member age in ready-made bands. Each band is labelled by its upper limit, for example [< 10], [< 25], [< 100]. The labels are text, so they sort alphabetically, not by size.
+- `'EventMembers'[Nationality]`: Member nationality. 200 stored values. Look the name up in values/nationalities.md.
+- `'EventMembers'[Marital Status]`: Member marital status. Values: [Divorced], [Married], [Not Married], [Separated], [Single], [Widowed].
+- `'EventMembers'[Member Type]`: Type of member (for example employee or dependent). Values: [Dependant], [Employee].
+- `'EventMembers'[Class]`: Insurance class of the member. Values: [A], [B], [Basic], [C], [VIP].
+- `'EventMembers'[Class Category]`: Category of the member's insurance class. Values: [C or Basic], [VIP or A or B].
+- `'EventMembers'[Identity Type]`: Member identity type. Values: [Expat], [Saudi], [Visitor].
+- `'EventMembers'[Identity Document Type]`: Member identity document type. Values: [Entry Visa], [Iqama], [NationalID], [New Born], [Passport].
+- `'EventMembers'[Job]`: Member job. 3796 stored values. Look the name up in values/occupations.md.
 
 ### 'Quotes'
 
@@ -126,14 +138,14 @@ Reference a column as `'Table'[Column]`.
 
 ### 'DeclarationQuestions'
 
-- `'DeclarationQuestions'[Question]`: Health declaration question.
-- `'DeclarationQuestions'[Question Type]`: Type of health declaration question.
+- `'DeclarationQuestions'[Question]`: Health declaration question code. Holds question codes only: [Q01] to [Q10]. To pick a question by meaning use 'DeclarationQuestions'[Question Type].
+- `'DeclarationQuestions'[Question Type]`: Type of health declaration question. Values: [BMI], [Disease Type], [Height], [Is Medical Report Uploaded], [Pregnancy Status], [Weight].
 
 ### 'DeclarationAnswers'
 
-- `'DeclarationAnswers'[Answer]`: Health declaration answer.
-- `'DeclarationAnswers'[Answer Type]`: Type of health declaration answer.
-- `'DeclarationAnswers'[Answer Parent]`: Parent group of the answer.
+- `'DeclarationAnswers'[Answer]`: Health declaration answer. 77 stored values. Look the name up in values/health-sme-declaration-answers.md.
+- `'DeclarationAnswers'[Answer Type]`: Type of health declaration answer. Values: [BMI Category], [Disease Type], [Is Medical Report Uploaded], [Pregnancy Status].
+- `'DeclarationAnswers'[Answer Parent]`: Parent group of the answer. 49 stored values. Look the name up in values/health-sme-declaration-answer-groups.md.
 
 ### 'EventMemberDeclarations'
 
@@ -243,3 +255,57 @@ All measures live in `'DAX Measures'`. Reference a measure as `[Measure name]`, 
 - `[Avg Answer Value]`: Average numeric answer value in the health declarations.
 - `[# Member Declaration Answers %]`: Share of health declaration questions that were answered. Ratio: show as a percentage.
 - `[# Customers - New Active]`: Distinct new customers whose policy has not expired yet.
+
+## Derived metrics
+
+Metrics users ask for that have no measure in the model. These are proposed formulas. Present them as proposals, as SKILL.md describes: say there is no official measure, show the formula used, and offer the alternatives.
+
+### Conversion rate
+
+No measure exists. Proposed formulas, not confirmed by the BI team.
+
+Building blocks: [# Queries] (requests created), [# Policies], [# Additions], [# Transactions], and 'EventTypes'[Event Type] with values [New Policy] and [Addition].
+
+| Formula | Calculation | Meaning |
+|---|---|---|
+| New policy conversion | [# Policies] divided by [# Queries] filtered to New Policy | Of the requests for a new policy, how many were purchased. Usually what 'conversion rate' means. |
+| Addition conversion | [# Additions] divided by [# Queries] filtered to Addition | Of the requests to add members, how many were purchased. |
+| Blended conversion | [# Transactions] divided by all [# Queries] | Both request types together. |
+
+All variants in one query:
+
+```dax
+EVALUATE
+ROW(
+    "New policy queries", CALCULATE([# Queries], TREATAS({"New Policy"}, 'EventTypes'[Event Type])),
+    "Policies", [# Policies],
+    "New policy conversion", DIVIDE([# Policies], CALCULATE([# Queries], TREATAS({"New Policy"}, 'EventTypes'[Event Type]))),
+    "Addition queries", CALCULATE([# Queries], TREATAS({"Addition"}, 'EventTypes'[Event Type])),
+    "Additions", [# Additions],
+    "Addition conversion", DIVIDE([# Additions], CALCULATE([# Queries], TREATAS({"Addition"}, 'EventTypes'[Event Type]))),
+    "All queries", [# Queries],
+    "Transactions", [# Transactions],
+    "Blended conversion", DIVIDE([# Transactions], [# Queries])
+)
+```
+
+Never divide [# Policies] by unfiltered [# Queries]: the denominator would include addition requests. With a period filter the numerator follows the payment date and the denominator the created date; say so.
+
+### Average members per policy
+
+No measure exists. Proposed formula.
+
+Building blocks: [# Policy Members], [# Policies].
+
+| Formula | Calculation | Meaning |
+|---|---|---|
+| Members per new policy | [# Policy Members] divided by [# Policies] | Average group size of new policies. |
+
+All variants in one query:
+
+```dax
+EVALUATE
+ROW("Policy members", [# Policy Members], "Policies", [# Policies], "Members per policy", DIVIDE([# Policy Members], [# Policies]))
+```
+
+Use [# Policy Members], not [# Members], so additions are not counted against new policies.

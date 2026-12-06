@@ -6,10 +6,22 @@ Use only the tables, columns and measures listed here. Copy every name character
 
 ## Contents
 
+- [Before you answer](#before-you-answer)
 - [Model rules](#model-rules)
 - [Tables](#tables)
 - [Columns](#columns)
 - [Measures](#measures)
+- [Derived metrics](#derived-metrics)
+
+## Before you answer
+
+These splits change almost every figure in this model. Check each one against the question. If the question does not settle it, follow the ambiguity rules in SKILL.md: show the variants side by side, or ask.
+
+- With or without VAT? In this model [GWP] includes VAT. [GWP (without vat)] excludes it.
+- Contracts or policies? A contract is the lease and can carry several policies.
+- Which date? Policies follow the purchase date, quotes the request date, and the cancellation measures exist per purchase date, cancellation date and cancellation request date.
+- Which lessor grouping? 'Lessors'[Lessor] is the individual lessor, 'LessorTypes'[Lessor Type] and 'Lessors'[Custom Lessor Type] are two different groupings.
+- Makes and models have several spellings each. Use every stored value listed on the make's or model's line in the value list.
 
 ## Model rules
 
@@ -19,6 +31,8 @@ Use only the tables, columns and measures listed here. Copy every name character
 - A contract is the lease agreement and can carry several policies over its life. Use the contract measures for contracts and the policy measures for policies.
 - Policy measures use the 'Events' table and quote measures use the 'Quotes' table. Both can be split by lessor, insurance company, vehicle, city, customer and the bin tables.
 - Measures ending in % that are named after a count or amount (for example [# Policies %]) return the share of the total across the current breakdown.
+- To filter the Riyadh region use TREATAS({"Riyadh", "Riyadh" & UNICHAR(160)}, 'Cities'[Region]). The stored value appears to carry an invisible trailing space.
+- Many columns contain a blank value for records where the attribute is unknown. A blank row in a breakdown is normal; keep it and label it as not specified.
 - Never return individual customers. Answers are aggregated figures only.
 
 ## Tables
@@ -40,15 +54,15 @@ Reference a column as `'Table'[Column]`.
 
 - `'Dates'[Date]`: Date at day grain. Use for a specific day, a date range, or time intelligence.
 - `'Dates'[Year]`: 4-digit calendar year.
-- `'Dates'[Quarter]`: Quarter label.
+- `'Dates'[Quarter]`: Quarter label. Values: [Q1], [Q2], [Q3], [Q4].
 - `'Dates'[Year-Quarter]`: Year and quarter label.
 - `'Dates'[MonthNo]`: Month number (1-12).
-- `'Dates'[Month]`: Short month name.
-- `'Dates'[MonthFull]`: Full month name.
+- `'Dates'[Month]`: Short month name. Values: [Jan], [Feb], [Mar], [Apr], [May], [Jun], [Jul], [Aug], [Sep], [Oct], [Nov], [Dec].
+- `'Dates'[MonthFull]`: Full month name. Values: [January], [February], [March], [April], [May], [June], [July], [August], [September], [October], [November], [December].
 - `'Dates'[Year-Month]`: Year and month label, useful for monthly trends across years.
 - `'Dates'[Week]`: Week of the year label.
 - `'Dates'[DayNo]`: Day of the month (1-31).
-- `'Dates'[Day]`: Name of the day of the week.
+- `'Dates'[Day]`: Name of the day of the week. Values: [Sunday], [Monday], [Tuesday], [Wednesday], [Thursday], [Friday], [Saturday].
 - `'Dates'[WeekDay]`: Day of the week number (1-7).
 
 ### 'Times'
@@ -57,107 +71,106 @@ Reference a column as `'Table'[Column]`.
 
 ### 'Lessors'
 
-- `'Lessors'[Lessor]`: Leasing company (lessor) name.
-- `'Lessors'[Company]`: Company group the lessor belongs to.
-- `'Lessors'[Custom Lessor Type]`: Business grouping of lessors.
-- `'Lessors'[Source]`: Source system of the lessor.
+- `'Lessors'[Lessor]`: Leasing company (lessor) name. Values: [AlRajhi], [AlInma], [AlJabr], [ANB], [BankAlBilad], [AlJazeera], [DarEtman], [ENBD], [Emkan], [Ijarah], [Morabha], [NFH], [Raya], [RiyadBank], [SFL], [SNB], [Taajeer], [AlAoula], [Tawkelat], [Tayseer], [AlWataniya], [Yanal], [ALJ], [Nama], [Tayseer_V2], [SFC].
+- `'Lessors'[Company]`: Company group the lessor belongs to. Values: [rasan], [ihc].
+- `'Lessors'[Custom Lessor Type]`: Business grouping of lessors. Values: [AlRajhi], [Tameeni], [SNB], [ALJ].
+- `'Lessors'[Source]`: Source system of the lessor. Values: [Leasing].
 
 ### 'LessorTypes'
 
-- `'LessorTypes'[Lessor Type]`: Lessor type. Values: [TRIA], [IHC], [Tameeni].
+- `'LessorTypes'[Lessor Type]`: Lessor type. Values: [TRIA-ARB], [TRIA-SNB], [ihc], [Tameeni].
 
 ### 'InsuranceCompanies'
 
-- `'InsuranceCompanies'[IC]`: Insurance company full name in English.
-- `'InsuranceCompanies'[ICShort]`: Insurance company short name.
+- `'InsuranceCompanies'[IC]`: Insurance company full name in English. 30 stored values. Look the name up in values/insurance-companies.md.
+- `'InsuranceCompanies'[ICShort]`: Insurance company short name. 30 stored values. Look the name up in values/insurance-companies.md. Short codes such as [ART], [AICC], [Der3].
 
 ### 'PolicyTypes'
 
-- `'PolicyTypes'[Policy Type]`: Policy type. Values: [New Policy], [Renewal].
+- `'PolicyTypes'[Policy Type]`: Policy type. Values: [New Policy], [Renewal], [Unkown]. Copy the spelling exactly, including [Unkown].
 
 ### 'QuotationTypes'
 
-- `'QuotationTypes'[Quotation Type]`: Type of quotation.
+- `'QuotationTypes'[Quotation Type]`: Type of quotation. Values: [New Business], [Renewal], [Unkown]. Copy the spelling exactly, including [Unkown].
 
 ### 'Cities'
 
-- `'Cities'[City]`: City name in English.
-- `'Cities'[Region]`: Region name in English.
+- `'Cities'[City]`: City name in English. 152 stored values. Look the name up in values/cities.md.
+- `'Cities'[Region]`: Region name in English. Values: [Riyadh], [Makkah], [Madinah], [Qasim], [Eastern], [Asir], [Tabouk], [Hail], [Northern Border], [Jizan], [Najran], [Baha], [Al-Jouf]. Riyadh appears to be stored with an invisible trailing space, so a plain "Riyadh" filter can match nothing. Filter it with TREATAS({"Riyadh", "Riyadh" & UNICHAR(160)}, 'Cities'[Region]), which works either way.
 
 ### 'RepairMethods'
 
-- `'RepairMethods'[Repair Method]`: Repair method (agency or workshop).
+- `'RepairMethods'[Repair Method]`: Repair method. Values: [Agency], [Non-Agency].
 
 ### 'Vehicles'
 
-- `'Vehicles'[Make]`: Vehicle make (brand).
-- `'Vehicles'[Model]`: Vehicle model.
-- `'Vehicles'[Make-Model]`: Vehicle make and model combined.
+- `'Vehicles'[Make]`: Vehicle make (brand). 272 stored values. Look the name up in values/vehicle-makes.md. Stored partly in English and partly in Arabic, with several spellings of the same name: use every stored value listed on the line.
+- `'Vehicles'[Model]`: Vehicle model. 2501 stored values. Look the name up in values/vehicle-models.md. Stored partly in English and partly in Arabic, with several spellings of the same name: use every stored value listed on the line.
+- `'Vehicles'[Make-Model]`: Vehicle make and model combined. Make and model joined by a hyphen, for example [BAIC-X55]. Same mixed spellings as the make and model columns.
 - `'Vehicles'[Manufacture Year]`: Vehicle manufacture year.
-- `'Vehicles'[Body]`: Vehicle body type.
-- `'Vehicles'[Color]`: Vehicle colour.
-- `'Vehicles'[Vehicle Purpose]`: Purpose the vehicle is used for.
+- `'Vehicles'[Body]`: Vehicle body type. Values: [Seedan], [Small Car 4 Doors], [Truck Less Than 3500 KG], [Open-Air Car 4 Doors], [Sport Car], [Small Car 2 Doors], [Bus Less than 51 seaters], [Motorcycle 2 Wheels], [Truck More Than 3500 KG], [Bus Above 15 Benches], [Public Works Equipment], [Motorcycle 3 Wheels], [Agricultural Heavy Equipment], [Open-Air Car 2 Doors], [Motorcycle 4 Wheels], [Other].
+- `'Vehicles'[Color]`: Vehicle colour. Free text entered in Arabic with many spellings of the same colour (345 distinct values). Not reliable as a filter; say so if the user asks for a breakdown by colour.
+- `'Vehicles'[Vehicle Purpose]`: Purpose the vehicle is used for. Values: [Private], [Passengers Transport Or Uber/Careem], [Commercial].
 
 ### 'Customers'
 
-- `'Customers'[Gender]`: Customer gender.
-- `'Customers'[Marital Status]`: Customer marital status.
-- `'Customers'[Nationality]`: Customer nationality.
-- `'Customers'[Identity Type]`: Customer identity type.
+- `'Customers'[Gender]`: Customer gender. Values: [M], [F], [NA].
+- `'Customers'[Marital Status]`: Customer marital status. Values: [Not Married], [Married], [Single], [Separated], [Divorced].
+- `'Customers'[Nationality]`: Customer nationality. 180 stored values. Look the name up in values/nationalities.md.
+- `'Customers'[Identity Type]`: Customer identity type. Values: [Saudi], [Expat].
 - `'Customers'[License Years]`: Years the customer has held a driving licence.
-- `'Customers'[Driving Experience (bins)]`: Driving experience in ready-made bands.
+- `'Customers'[Driving Experience (bins)]`: Driving experience in ready-made bands. Each band is labelled by its upper limit, for example [< 5], [< 10], [< 25]. The labels are text, so they sort alphabetically, not by size.
 
 ### 'CustomerAgeBins'
 
-- `'CustomerAgeBins'[Customer Age (bins)]`: Customer age in ready-made bands. Works for policies and quotes.
+- `'CustomerAgeBins'[Customer Age (bins)]`: Customer age in ready-made bands. Works for policies and quotes. Each band is labelled by its upper limit, for example [< 25], [< 30], [< 95]. The labels are text, so they sort alphabetically, not by size.
 
 ### 'VehicleAgeBins'
 
-- `'VehicleAgeBins'[Vehicle Age (bins)]`: Vehicle age in ready-made bands. Works for policies and quotes.
+- `'VehicleAgeBins'[Vehicle Age (bins)]`: Vehicle age in ready-made bands. Works for policies and quotes. Values: [< 5], [< 10], [< 15]. Each band is labelled by its upper limit.
 
 ### 'SumInsuredBins'
 
-- `'SumInsuredBins'[SumInsured (bins)]`: Sum insured in ready-made bands. Works for policies and quotes.
+- `'SumInsuredBins'[SumInsured (bins)]`: Sum insured in ready-made bands. Works for policies and quotes. Each band is labelled by its upper limit, for example [< 150K], [< 300K], [< 1000K]. The labels are text, so they sort alphabetically, not by size. K means thousand.
 
 ### 'SumInsuredBinsV2'
 
-- `'SumInsuredBinsV2'[SumInsured (bins) V2]`: Sum insured in an alternative set of bands.
+- `'SumInsuredBinsV2'[SumInsured (bins) V2]`: Sum insured in an alternative set of bands. Values: [<= 50K], [51K to 75K], [76K to 100K], [101K to 150K], [151K to 200K], [201K to 300K], [301K to 500K], [501K to 1M], [> 1M], [Unknown]. Prefer this column for a sum insured breakdown.
 
 ### 'DeductibleAmounts'
 
-- `'DeductibleAmounts'[Deductible Amount]`: Deductible amount of the policy or of the request.
+- `'DeductibleAmounts'[Deductible Amount]`: Deductible amount of the policy or of the request. Values: [1000], [1500], [2000], [2500], [3000], [4000], [5000], [6000], [7000], [7500], [10000].
 
 ### 'NCDFreeYears'
 
-- `'NCDFreeYears'[NCD Free Years]`: Number of claim-free years (No Claims Discount).
+- `'NCDFreeYears'[NCD Free Years]`: Number of claim-free years (No Claims Discount). Values: [0], [1], [2], [3], [4], [5], [11], [12], [13], [14], [15].
 
 ### 'Features'
 
-- `'Features'[Feature]`: Feature (additional cover) included.
-- `'Features'[Feature Type]`: Type of feature.
+- `'Features'[Feature]`: Feature (additional cover) included. 43 stored values. Look the name up in values/leasing-features.md.
+- `'Features'[Feature Type]`: Type of feature. Values: [Paid].
 
 ### 'Events'
 
-- `'Events'[Policy Status]`: Current status of the policy.
-- `'Events'[Policy Category]`: Category of the policy.
+- `'Events'[Policy Status]`: Current status of the policy. Values: [Not Initiated], [Stopped], [Policy Renewed], [Cancelled], [Quotes Generated], [Policy Issued Externally As TPL], [Initiated For Renewal], [Offer Accepted], [Failed], [Issuing Policy], [Offer Selected].
 - `'Events'[IsCancelled]`: Boolean. TRUE when the policy was cancelled.
 - `'Events'[IsStopped]`: Boolean. TRUE when the contract was stopped.
 - `'Events'[IsRenewal]`: Boolean. TRUE when the policy is a renewal.
 - `'Events'[Renewal Type]`: Renewal type. Values: [Migrated], [Internal].
-- `'Events'[Renewal Action]`: Action taken on the renewal.
+- `'Events'[Renewal Action]`: Action taken on the renewal. Values: [Confirm], [Manual Confirmation], [Stop].
 - `'Events'[IsPendingToRenewal]`: Boolean. TRUE when the policy is pending renewal.
 - `'Events'[IsRenewCancelled]`: Boolean. TRUE when the renewal was cancelled.
 - `'Events'[IsNajmUploaded]`: Boolean. TRUE when the policy was uploaded to Najm.
 - `'Events'[IsAcknowledged]`: Boolean. TRUE when the policy was acknowledged.
-- `'Events'[Tenure Months]`: Lease tenure in months.
+- `'Events'[Tenure Months]`: Lease tenure in months. Values: [12], [24], [36], [48], [60], [72].
 - `'Events'[Contract Duration]`: Duration of the lease contract.
-- `'Events'[Driving Percentage]`: Driving percentage declared for the driver.
+- `'Events'[Driving Percentage]`: Driving percentage declared for the driver. A number from 0 to 100 in most records, with a few outliers such as [-100] and [10000].
 - `'Events'[Customer Age]`: Customer age in years at the request.
 - `'Events'[VehicleAge]`: Vehicle age in years at the request.
 - `'Events'[SumInsured]`: Sum insured of the individual policy. Use only for custom brackets; for totals use the measures.
-- `'Events'[Policy Issue TAT Minutes (bins)]`: Policy issuance turnaround time in ready-made bands.
-- `'Events'[Najm Upload TAT Minutes (bins)]`: Najm upload turnaround time in ready-made bands.
-- `'Events'[Shadow Balance Overall (bins)]`: Shadow balance in ready-made bands.
+- `'Events'[Policy Issue TAT Minutes (bins)]`: Policy issuance turnaround time in ready-made bands. Very fine bands, 4,234 of them (for example [< 5.00], [< 150.00]). Too granular for a breakdown: use the average, minimum and maximum turnaround measures instead.
+- `'Events'[Najm Upload TAT Minutes (bins)]`: Najm upload turnaround time in ready-made bands. Very fine bands, 5,664 of them (for example [< 5.00], [< 150.00]). Too granular for a breakdown: use the average, minimum and maximum turnaround measures instead.
+- `'Events'[Shadow Balance Overall (bins)]`: Shadow balance in ready-made bands. Values: [Less than -100,000], [-100,000 to -40,001], [-80,000 to -60,001], [-60,000 to -40,001], [-40,000 to -20,001], [-20,000 to -10,001], [-10,000 to -8,001], [-8,000 to -6,001], [-6,000 to -4,001], [-4,000 to -2,001], [-2,000 to -1], [0], [1 to 2,000], [2,001 to 4,000], [4,001 to 6,000], [6,001 to 8,000], [8,001 to 10,000], [10,001 to 20,000], [20,001 to 40,000], [40,001 to 60,000], [60,001 to 80,000], [80,001 to 100,000], [More than 100,000].
 - `'Events'[NCDDiscount]`: No Claims Discount amount. No measure exists: use SUM.
 - `'Events'[OtherDiscount]`: Other discount amount. No measure exists: use SUM.
 - `'Events'[TotalDiscountWithoutVAT]`: Total discount excluding VAT. No measure exists: use SUM.
@@ -169,21 +182,21 @@ Reference a column as `'Table'[Column]`.
 
 ### 'Quotes'
 
-- `'Quotes'[QuotationStatus]`: Status of the quotation.
+- `'Quotes'[QuotationStatus]`: Status of the quotation. Values: [Initiated], [Accepted], [Purchased].
 - `'Quotes'[IsPurchased]`: Boolean. TRUE when the quote was purchased.
 - `'Quotes'[IsAcceptedQuote]`: Boolean. TRUE when the quote was accepted.
 - `'Quotes'[IsActiveQuote]`: Boolean. TRUE when the quote is still active.
 - `'Quotes'[IsValidResponse]`: Boolean. TRUE when the insurance company returned a valid quote.
 - `'Quotes'[IsLateResponse]`: Boolean. TRUE when the insurance company responded late.
-- `'Quotes'[Competition]`: Competitive position of the quote against the other quotes of the same request.
-- `'Quotes'[Difference To Winning  Category]`: Price gap between the quote and the winning quote, in bands.
-- `'Quotes'[Accepted Deductible Amount]`: Deductible option that was accepted.
+- `'Quotes'[Competition]`: Competitive position of the quote against the other quotes of the same request. Values: [No Quotation], [Competitive], [Not Competitive].
+- `'Quotes'[Difference To Winning  Category]`: Price gap between the quote and the winning quote, in bands. Values: [Best Offer], [0% to 5%], [5% to 10%], [10% to 20%], [More than 20%], [Late Quotation], [No Quotation]. The column name has two spaces between Winning and Category.
+- `'Quotes'[Accepted Deductible Amount]`: Deductible option that was accepted. Values: [0], [1000], [1500], [2000], [2500], [3000], [4000], [5000], [6000], [7000], [7500], [10000].
 
 ### 'QuoteDeductibles'
 
-- `'QuoteDeductibles'[DeductibleAmount]`: Deductible option of the quoted price.
-- `'QuoteDeductibles'[Competition]`: Competitive position of the price for that deductible option.
-- `'QuoteDeductibles'[DifferenceToWinningCategory]`: Price gap to the winning price for that deductible option, in bands.
+- `'QuoteDeductibles'[DeductibleAmount]`: Deductible option of the quoted price. Values: [500], [1000], [1500], [2000], [2500], [3000], [3500], [4000], [4500], [5000], [5500], [6000], [6500], [7000], [7500], [10000], [20000], [25000], [35000], [50000].
+- `'QuoteDeductibles'[Competition]`: Competitive position of the price for that deductible option. Values: [Not Competitive], [Competitive], [Other].
+- `'QuoteDeductibles'[DifferenceToWinningCategory]`: Price gap to the winning price for that deductible option, in bands. Values: [Best Offer], [0% to 5%], [5% to 10%], [10% to 20%], [More than 20%], [Other].
 
 ## Measures
 
@@ -308,3 +321,56 @@ All measures live in `'DAX Measures'`. Reference a measure as `[Measure name]`, 
 - `[Refunded Vat Amount]`: VAT part of the refunded amount.
 - `[Refunded Amount (without vat) per Cancelled Date]`: Refunded amount without VAT, counted on the cancellation date.
 - `[Refunded Amount (with vat) per Cancelled Date]`: Refunded amount with VAT, counted on the cancellation date.
+
+## Derived metrics
+
+Metrics users ask for that have no measure in the model. These are proposed formulas. Present them as proposals, as SKILL.md describes: say there is no official measure, show the formula used, and offer the alternatives.
+
+### Conversion rate
+
+No single measure exists. Proposed formulas, not confirmed by the BI team.
+
+Building blocks: [# Queries] (requests, by created date), [# Policies per Created Date], [# Policies], [# Quotes - Accepted], [Quotes - Accepted Success Rate %] (existing measure).
+
+| Formula | Calculation | Meaning |
+|---|---|---|
+| Request to policy | [# Policies per Created Date] divided by [# Queries] | Of the requests created in the period, how many became policies. Both sides on the created date. |
+| Accepted quote to policy | [Quotes - Accepted Success Rate %] | Existing measure: policies over accepted quotes. |
+
+All variants in one query:
+
+```dax
+EVALUATE
+ROW(
+    "Requests", [# Queries],
+    "Policies by created date", [# Policies per Created Date],
+    "Request to policy", DIVIDE([# Policies per Created Date], [# Queries]),
+    "Accepted quote to policy", [Quotes - Accepted Success Rate %]
+)
+```
+
+Do not divide [# Policies] by [# Queries] over a period: the first follows the purchase date and the second the created date.
+
+### Cancellation rate
+
+No measure exists. Proposed formulas.
+
+Building blocks: [# Policies], [# Policies - Cancelled], [# Policies - Cancelled per Cancelled Date].
+
+| Formula | Calculation | Meaning |
+|---|---|---|
+| Cancelled share of policies sold | [# Policies - Cancelled] divided by [# Policies] | Of the policies purchased in the period, how many were later cancelled. |
+| Cancellations in the period over sales in the period | [# Policies - Cancelled per Cancelled Date] divided by [# Policies] | Cancellations that happened in the period, against sales in the same period. |
+
+All variants in one query:
+
+```dax
+EVALUATE
+ROW(
+    "Policies", [# Policies],
+    "Cancelled, by purchase date", [# Policies - Cancelled],
+    "Cancelled share of policies sold", DIVIDE([# Policies - Cancelled], [# Policies]),
+    "Cancelled, by cancellation date", [# Policies - Cancelled per Cancelled Date],
+    "Cancellations over sales in the period", DIVIDE([# Policies - Cancelled per Cancelled Date], [# Policies])
+)
+```
