@@ -50,7 +50,7 @@ Use `TREATAS` to filter on listed values:
 
 ```dax
 TREATAS({2026}, 'Dates'[Year])
-TREATAS({"COMP"}, 'Policies'[EventType])
+TREATAS({"Comp"}, 'Policies'[EventType])
 TREATAS({"Toyota", "Hyundai"}, 'Make'[MakeUnified])
 TREATAS({TRUE}, 'Policies'[IsLuxuryCar])
 ```
